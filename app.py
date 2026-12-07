@@ -473,7 +473,7 @@ with gr.Blocks(title="Hospital Management System", theme=gr.themes.Soft()) as de
         with gr.Tab("Machine Learning"):
             gr.Markdown(
                 "## Appointment Status Prediction Demo\n"
-                "This demo trains a simple Random Forest model using the appointment records."
+                "This demo trains an XGBoost model using the appointment records."
             )
             ml_btn = gr.Button("Train ML Model", variant="primary")
             ml_output = gr.Textbox(label="ML Result", lines=3, interactive=False)
